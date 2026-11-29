@@ -67,4 +67,4 @@ TypeScript, React, Node.js, Express, PostgreSQL, Docker, Vitest, GitHub Actions.
 
 ## Author
 
-Badr Eddine Zaroual, engineering student (cybersecurity), EMSI Marrakech.
+[baderedd](https://github.com/baderedd)
